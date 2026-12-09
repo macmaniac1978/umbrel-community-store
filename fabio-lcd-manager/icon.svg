@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" rx="56" fill="#1f2a3a"/>
+  <rect x="28" y="74" width="200" height="108" rx="14" fill="#0e1722" stroke="#4a5a70" stroke-width="6"/>
+  <rect x="40" y="86" width="176" height="84" rx="6" fill="#b6e36a"/>
+  <g fill="#27401a" font-family="Courier New, monospace" font-weight="bold" font-size="26">
+    <text x="50" y="118">LCD MANAGER</text>
+    <text x="50" y="154">CPU 12%  21:45</text>
+  </g>
+  <circle cx="64" cy="208" r="6" fill="#4a5a70"/>
+  <circle cx="192" cy="208" r="6" fill="#4a5a70"/>
+</svg>
