@@ -3,6 +3,7 @@ id: fabio-lcd-manager
 category: automation
 name: LCD Manager
 version: "0.1.0"
+icon: https://raw.githubusercontent.com/macmaniac1978/umbrel-community-store/main/fabio-lcd-manager/icon.svg
 tagline: Gestisci il display LCD del tuo QNAP
 description: >-
   Accendi, spegni e mostra informazioni di sistema sul display LCD dei NAS QNAP
@@ -20,4 +21,3 @@ defaultPassword: ""
 releaseNotes: ""
 submitter: Fabio
 submission: ""
-icon: https://raw.githubusercontent.com/macmaniac1978/umbrel-community-store/main/fabio-lcd-manager/icon.svg
