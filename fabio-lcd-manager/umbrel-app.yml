@@ -1,0 +1,22 @@
+manifestVersion: 1
+id: fabio-lcd-manager
+category: automation
+name: LCD Manager
+version: "0.1.0"
+tagline: Gestisci il display LCD del tuo QNAP
+description: >-
+  Accendi, spegni e mostra informazioni di sistema sul display LCD dei NAS QNAP
+  (driver ICP A106, CFontzPacket, Futaba mdm166a) tramite LCDproc.
+developer: Fabio
+website: ""
+dependencies: []
+repo: ""
+support: ""
+port: 8095
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submitter: Fabio
+submission: ""
