@@ -1,11 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
-  <rect width="256" height="256" rx="56" fill="#1f2a3a"/>
-  <rect x="28" y="74" width="200" height="108" rx="14" fill="#0e1722" stroke="#4a5a70" stroke-width="6"/>
-  <rect x="40" y="86" width="176" height="84" rx="6" fill="#b6e36a"/>
-  <g fill="#27401a" font-family="Courier New, monospace" font-weight="bold" font-size="26">
-    <text x="50" y="118">LCD MANAGER</text>
-    <text x="50" y="154">CPU 12%  21:45</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f86ff"/>
+      <stop offset="1" stop-color="#0f6be0"/>
+    </linearGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4cff3a"/>
+      <stop offset="1" stop-color="#2fd62a"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#181c20" stroke-linejoin="round" stroke-linecap="round">
+    <!-- scheda -->
+    <rect x="6" y="96" width="500" height="326" rx="16" fill="url(#card)" stroke-width="12"/>
+    <!-- piedini in alto -->
+    <g fill="#181c20" stroke="none">
+      <rect x="76" y="112" width="12" height="36" rx="3"/>
+      <rect x="110" y="112" width="12" height="36" rx="3"/>
+      <rect x="144" y="112" width="12" height="36" rx="3"/>
+      <rect x="178" y="112" width="12" height="36" rx="3"/>
+      <rect x="212" y="112" width="12" height="36" rx="3"/>
+      <rect x="246" y="112" width="12" height="36" rx="3"/>
+      <rect x="280" y="112" width="12" height="36" rx="3"/>
+      <circle cx="45" cy="138" r="9"/>
+      <circle cx="45" cy="380" r="9"/>
+      <circle cx="468" cy="380" r="9"/>
+    </g>
+    <!-- cornice -->
+    <rect x="40" y="180" width="432" height="170" rx="26" fill="#2b7fd8" stroke-width="12"/>
+    <path d="M40 232h24v66h-24M472 232h-24v66h24" fill="none" stroke-width="12"/>
+    <!-- schermo -->
+    <rect x="92" y="202" width="322" height="118" rx="8" fill="url(#lcd)" stroke-width="12"/>
+    <!-- testo LCD -->
+    <g fill="none" stroke-width="16" stroke-linecap="butt" stroke-linejoin="miter">
+      <path d="M152 228V288H196"/>
+      <path d="M268 238A32 32 0 1 0 268 280"/>
+      <path d="M298 228H318A30 30 0 0 1 318 288H298Z"/>
+    </g>
   </g>
-  <circle cx="64" cy="208" r="6" fill="#4a5a70"/>
-  <circle cx="192" cy="208" r="6" fill="#4a5a70"/>
 </svg>
